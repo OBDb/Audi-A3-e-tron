@@ -1,11 +1,11 @@
 command_id: 7E0.7E8.2211BD
 test_cases:
 - expected_values:
-    A3E_PQ35_OIL_LVL_CRIT: 12.396
+    A3E_EOT_ECM: 36.8
   response: 7E8056211BD0C1B
 - expected_values:
-    A3E_PQ35_OIL_LVL_CRIT: 12.408
+    A3E_EOT_ECM: 37.1
   response: 7E8056211BD0C1E
 - expected_values:
-    A3E_PQ35_OIL_LVL_CRIT: 12.416
+    A3E_EOT_ECM: 37.3
   response: 7E8056211BD0C20
